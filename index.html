@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Vamos Turistiando | Nacozari 2026</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo-placeholder">
+        <img src="img/logo1.jpeg" alt="Logo de Vamos Turistiando" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#sobre">Sobre el proyecto</a></li>
+          <li><a href="#galeria">Galería</a></li>
+        </ul>
+      </nav>
+      <a href="https://forms.gle/AxXxaJahrxJQ4vAr7" class="contact-btn"
+        >Registro</a
+      >
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <h1>Bienvenidos a Vamos Turistiando</h1>
+        <h2>Nacozari 2026</h2>
+        <p>
+          Descubre los mejores destinos turísticos. Explora, comparte y disfruta
+          de tus viajes.
+        </p>
+        <a href="#analisis" class="cta-btn">Ver Predicciones 2026</a>
+      </section>
+
+      <section id="sobre" class="presentation">
+        <div class="text-block">
+          <h3>¿Qué es Vamos Turisteando?</h3>
+          <p>
+            Una iniciativa estudiantil para promover el turismo y el desarrollo
+            local.
+          </p>
+          <button class="info-btn">Conoce más</button>
+        </div>
+        <div class="actions-block">
+          <a href="https://forms.gle/AxXxaJahrxJQ4vAr7" class="action-link"
+            >Registro al evento</a
+          >
+          <a href="#" class="action-link">Descargar itinerario</a>
+        </div>
+      </section>
+
+      <section id="analisis" class="impact">
+        <h3>Análisis Predictivo de Afluencia</h3>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <h4>Para estudiantes desarrollo y experiencia</h4>
+          </div>
+          <div class="benefit-card">
+            <h4>Para las localidades turismo y progreso</h4>
+          </div>
+        </div>
+
+        <div class="vision-container">
+          <h3>Vision a futuro</h3>
+          <p>
+            Vamos turistiando como un proyecto anual de compromiso regional y
+            desarrollo sostenible.
+          </p>
+        </div>
+      </section>
+
+      <section id="galeria" class="gallery">
+        <h3>Galería de experiencias</h3>
+        <div class="carousel-container">
+          <button class="carousel-btn prev" onclick="moveSlide(-1)">
+            &#10094;
+          </button>
+
+          <div class="carousel-window">
+            <div class="carousel-track">
+              <div class="img-placeholder">
+                <img src="img/hero.jpeg" alt="Experiencia 1" />
+              </div>
+              <div class="img-placeholder">
+                <img src="img/logo2.jpeg" alt="Experiencia 2" />
+              </div>
+              <div class="img-placeholder">
+                <img src="" alt="Experiencia 3" />
+              </div>
+              <div class="img-placeholder">
+                <img src="" alt="Experiencia 3" />
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-btn next" onclick="moveSlide(1)">
+            &#10095;
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="main-footer">
+      <p>&copy; 2026 Vamos Turistiando.</p>
+    </footer>
+    <script src="js/carucecl.js"></script>
+  </body>
+</html>
