@@ -154,7 +154,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 5rem 5%;
+    padding: 3rem 5%;
     border-bottom: 2px solid var(--negro);
     background-color: var(--blanco);
     gap: 3rem;
@@ -203,7 +203,7 @@ nav {
 
 /* Sección Impacto / Análisis */
 .impact {
-    padding: 5rem 5%;
+    padding: 2rem 5%;
     border-bottom: 2px solid #9b9b9b;
 }
 
@@ -232,7 +232,7 @@ nav {
 .vision-container {
     background-color: var(--verde-oscuro);
     color: var(--blanco);
-    padding: 4rem 2rem;
+    padding: 3rem 2rem;
     text-align: center;
     border-radius: 15px;
     display: flex;
@@ -240,6 +240,11 @@ nav {
     align-items: center;
     justify-content: center;
     gap: 1rem;
+}
+
+.vision-container p {
+    max-width: 800px;
+    font-size: 1.2rem;
 }
 
 /* Sección Galería */
